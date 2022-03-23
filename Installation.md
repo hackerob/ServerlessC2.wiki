@@ -39,3 +39,12 @@ python3 CloudDeploy.py build <your-email-address-here>
 
 
 ## CloudDeploy.py
+
+```
+Commands:
+Setup new ServerlessC2                 - build jim@gmail.com
+View Cloudformation config.js contents - config serverless-c2-deployment-1qa2ws3edf
+List ServerlessC2 Instances            - list
+View Cloudformation deployment status  - status
+Delete ServerlessC2 Instance           - destroy serverless-c2-deployment-1qa2ws3edf
+```
