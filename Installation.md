@@ -1,14 +1,23 @@
 ## Option 1 - AWS CloudShell (recommended)
 
-1. From an AWS CloudShell session in us-east-1 run the following commands:
+1. Log into the AWS console with a user that has Administrator privileges and open a CloudShell session in the us-east-1 region. 
+2. If it is your first time installing Serverless C2 in your AWS account run the commands below:
 ```
 git clone https://github.com/hackerob/ServerlessC2.git
 cd ServerlessC2
+```
+If you have already installed Serverless C2 in your AWS account run:
+```
+cd ServerlessC2
+git reset --hard origin/main (optional - this command will update the git repository to the most recent version)
+```
+3. From in inside the ServerlessC2 directory run the command below to deploy a new ServerlessC2 instance.
+```
 python3 CloudDeploy.py build <your-email-address-here>
 ```
-2. This will take a little under 5 minutes, but ya you have time to grab a coffee or beer!
+4. This will take a little under 5 minutes, go grab a coffee or beer!
 
-3. When the Python script finishes, it should print out the URL to your new Serverless C2 instance. Navigate to the URL and login with the credentials that have been sent to the email address you provided.
+5. When the Python script finishes, it should print out the URL to your new Serverless C2 instance. Navigate to the URL and login with the credentials that have been sent to the email address you provided.
 
 ## Option 2 - Any System with Python
 _Note: This deployment is not quite as easy and involves having high privileged AWS keys stored on your system._
