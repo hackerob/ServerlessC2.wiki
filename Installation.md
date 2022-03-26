@@ -1,5 +1,5 @@
 ## Option 1 - AWS CloudShell (recommended)
-_It is recommended that you install Serverless C2 in its own AWS account or at least not alongside other important AWS infrastructure.
+_It is recommended that you install Serverless C2 in its own AWS account or at least not alongside other important AWS infrastructure._
 
 1. Log into the AWS console with a user that has Administrator privileges and open a CloudShell session in the us-east-1 region. 
 2. If it is your first time installing Serverless C2 in your AWS account run the commands below:
