@@ -7,10 +7,11 @@ _It is recommended that you install Serverless C2 in its own AWS account or at l
 git clone https://github.com/hackerob/ServerlessC2.git
 cd ServerlessC2
 ```
-If you have already installed Serverless C2 in your AWS account run:
+If you have already installed Serverless C2 in your AWS account and would like to update to the most recent version run:
 ```
+sudo rm -r ServerlessC2
+git clone https://github.com/hackerob/ServerlessC2.git
 cd ServerlessC2
-git reset --hard origin/main (optional - this command will update the git repository to the most recent version)
 ```
 3. From in inside the ServerlessC2 directory run the command below to deploy a new ServerlessC2 instance.
 ```
